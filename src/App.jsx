@@ -101,7 +101,7 @@ export default function App() {
             <p className="text-lg text-gray-700 mb-8">I am a Master's student in Computer Science at UTSA, building upon 3+ years of corporate experience in software development. My expertise lies at the intersection of full-stack development and advanced AI/ML solutions, allowing me to build robust, end-to-end applications. I am driven by a passion for creating innovative, AI-driven technologies that push past traditional boundaries.</p>
 
             <div className="flex flex-wrap gap-4">
-              <a href="/resume.pdf" download className="px-6 py-3 border border-gray-300 rounded-lg text-teal-600 font-medium hover:bg-teal-50 transition duration-150">Download Resume</a>
+              <a href="Abhishek_Patil_Resume_New (3).pdf" download className="px-6 py-3 border border-gray-300 rounded-lg text-teal-600 font-medium hover:bg-teal-50 transition duration-150">Download Resume</a>
               <a href="https://github.com/Abhipatilap09" target="_blank" rel="noreferrer" className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition duration-150">GitHub Profile</a>
               <a href="https://www.linkedin.com/in/abhishek-patil-21b602216/" target="_blank" rel="noreferrer" className="px-6 py-3 border border-gray-300 rounded-lg hover:bg-gray-100 transition duration-150">LinkedIn</a>
             </div>
