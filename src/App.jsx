@@ -8,6 +8,50 @@ import React from 'react';
 
 export default function App() {
   // --- Data Definition ---
+  const highlights = [
+    {
+      label: 'Years of Experience',
+      value: '3+',
+      detail: 'Software engineering & AI/ML delivery',
+    },
+    {
+      label: 'End-to-End Projects',
+      value: '10+',
+      detail: 'From idea to deployment',
+    },
+    {
+      label: 'Model Accuracy',
+      value: '95%',
+      detail: 'Satellite image classifier',
+    },
+    {
+      label: 'Cloud Deployments',
+      value: '5+',
+      detail: 'Azure & containerized services',
+    },
+  ];
+
+  const focusAreas = [
+    'Full-stack product development',
+    'Production-ready ML pipelines',
+    'Data-driven UX improvements',
+  ];
+
+  const differentiators = [
+    {
+      title: 'Product-minded engineering',
+      desc: 'I translate user needs into scalable systems, balancing velocity with long-term maintainability.',
+    },
+    {
+      title: 'AI + software systems',
+      desc: 'Experience building ML workflows and integrating them into reliable, observable applications.',
+    },
+    {
+      title: 'Ownership & collaboration',
+      desc: 'Comfortable leading initiatives, aligning stakeholders, and shipping measurable outcomes.',
+    },
+  ];
+
   const projects = [
     {
       title: 'AI-Based Software Defect Prediction:',
@@ -97,8 +141,20 @@ export default function App() {
         <section id="about" className="grid md:grid-cols-2 gap-12 items-center">
           {/* Left Column: Intro Text and Links */}
           <div>
-            <h2 className="text-5xl font-extrabold mb-4 leading-tight text-gray-800">Building reliable software and intelligent systems.</h2>
+            <div className="inline-flex items-center gap-2 rounded-full bg-teal-50 px-4 py-2 text-sm font-semibold text-teal-700 shadow-sm">
+              <span className="h-2 w-2 rounded-full bg-teal-500"></span>
+              Open to full-time software engineering roles
+            </div>
+            <h2 className="text-5xl font-extrabold mb-4 mt-4 leading-tight text-gray-800">Building reliable software and intelligent systems.</h2>
             <p className="text-lg text-gray-700 mb-8">I am a Master's student in Computer Science at UTSA, building upon 3+ years of corporate experience in software development. My expertise lies at the intersection of full-stack development and advanced AI/ML solutions, allowing me to build robust, end-to-end applications. I am driven by a passion for creating innovative, AI-driven technologies that push past traditional boundaries.</p>
+            <ul className="mb-8 space-y-3 text-sm text-gray-700">
+              {focusAreas.map((item) => (
+                <li key={item} className="flex items-start gap-3">
+                  <span className="mt-2 h-2 w-2 rounded-full bg-teal-500"></span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
 
             <div className="flex flex-wrap gap-4">
               <a href="Abhishek_Patil_Resume_New (3).pdf" download className="px-6 py-3 border border-gray-300 rounded-lg text-teal-600 font-medium hover:bg-teal-50 transition duration-150">Download Resume</a>
@@ -117,6 +173,17 @@ export default function App() {
              onError={(e) => { e.target.onerror = null; e.target.src="https://placehold.co/300x300/e0f2f7/066d77?text=Error" }} 
             />
           </div>
+        </section>
+
+        {/* Highlights */}
+        <section className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
+          {highlights.map((item) => (
+            <div key={item.label} className="rounded-2xl border border-gray-100 bg-white p-6 text-center shadow-md">
+              <p className="text-3xl font-bold text-teal-600">{item.value}</p>
+              <p className="mt-2 text-sm font-semibold text-gray-800">{item.label}</p>
+              <p className="mt-2 text-xs text-gray-600">{item.detail}</p>
+            </div>
+          ))}
         </section>
 
         {/* Projects Showcase */}
@@ -172,7 +239,7 @@ export default function App() {
               <div>
                 <h5 className="text-lg font-bold mb-3 text-teal-700 border-b pb-1">DevOps & Cloud</h5>
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  **Azure** (Functions, DevOps), **Docker**, **Kubernetes**, Jenkins, GitHub Actions, CI/CD Pipelines.
+                  <span className="font-semibold text-gray-800">Azure</span> (Functions, DevOps), <span className="font-semibold text-gray-800">Docker</span>, <span className="font-semibold text-gray-800">Kubernetes</span>, Jenkins, GitHub Actions, CI/CD Pipelines.
                 </p>
               </div>
 
@@ -185,6 +252,19 @@ export default function App() {
               </div>
 
             </div>
+          </div>
+        </section>
+
+        {/* Differentiators */}
+        <section className="pt-4">
+          <h3 className="text-3xl font-bold mb-8 text-teal-600">Why Work With Me</h3>
+          <div className="grid gap-6 md:grid-cols-3">
+            {differentiators.map((item) => (
+              <div key={item.title} className="rounded-2xl border border-gray-100 bg-white p-6 shadow-md">
+                <h4 className="text-lg font-semibold text-gray-800">{item.title}</h4>
+                <p className="mt-3 text-sm text-gray-600">{item.desc}</p>
+              </div>
+            ))}
           </div>
         </section>
 
